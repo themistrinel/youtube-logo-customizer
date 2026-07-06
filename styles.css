@@ -1,0 +1,60 @@
+/* styles.css — Estilos base injetados no YouTube pela extensão */
+
+/* Oculta o logo original do YouTube com alta especificidade */
+ytd-topbar-logo-renderer ytd-logo,
+ytd-topbar-logo-renderer #logo-icon,
+ytd-topbar-logo-renderer tp-yt-iron-icon,
+ytd-topbar-logo-renderer svg,
+ytd-topbar-logo-renderer img,
+#logo ytd-logo,
+#logo svg,
+/* Oculta a sigla do país (ex: "BR") que aparece ao lado do logo */
+ytd-topbar-logo-renderer ytd-country-code,
+ytd-topbar-logo-renderer #country-code,
+#country-code,
+ytd-country-code {
+  display: none !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+/* Container do logo customizado */
+#ytlc-custom-logo {
+  display: inline-flex !important;
+  align-items: center !important;
+  text-decoration: none !important;
+  user-select: none !important;
+  white-space: nowrap !important;
+  flex-shrink: 0 !important;
+  cursor: pointer !important;
+  outline: none !important;
+  /* Reseta qualquer herança de cor do YouTube */
+  color: unset !important;
+  /* Transição para o hover no container inteiro */
+  transition: transform var(--ytlc-hover-duration, 200ms) ease,
+              opacity   var(--ytlc-hover-duration, 200ms) ease !important;
+  transform-origin: left center !important;
+}
+
+#ytlc-custom-logo:focus-visible {
+  outline: 2px solid rgba(255,255,255,0.4) !important;
+  outline-offset: 2px !important;
+  border-radius: 4px !important;
+}
+
+/* Partes do texto — reset de herança */
+#ytlc-custom-logo .ytlc-prefix,
+#ytlc-custom-logo .ytlc-highlight {
+  display: inline-block !important;
+  line-height: inherit !important;
+  transition: all var(--ytlc-hover-duration, 200ms) ease !important;
+  /* Impede que o YouTube force cor/background via herança */
+  -webkit-text-fill-color: unset !important;
+}
+
+#ytlc-custom-logo .ytlc-highlight {
+  border-style: solid !important;
+  border-width: 1px !important;
+}

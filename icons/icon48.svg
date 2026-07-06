@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="9" fill="#0f0f0f"/>
+  <!-- Y em branco — lado esquerdo -->
+  <text
+    x="14" y="36"
+    font-family="Arial Black, sans-serif"
+    font-size="32"
+    font-weight="900"
+    fill="#f1f1f1"
+    text-anchor="middle"
+  >Y</text>
+  <!-- bloco vermelho para o T -->
+  <rect x="24" y="8" width="20" height="32" rx="5" fill="#ff0000"/>
+  <!-- T em branco sobre o bloco -->
+  <text
+    x="34" y="36"
+    font-family="Arial Black, sans-serif"
+    font-size="32"
+    font-weight="900"
+    fill="#ffffff"
+    text-anchor="middle"
+  >T</text>
+</svg>
